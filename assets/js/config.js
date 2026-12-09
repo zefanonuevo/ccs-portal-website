@@ -3,7 +3,7 @@
 window.CCS = {
   name: 'CCS Commons',
   version: 'Draft v1',
-  release: '0.14.7',   // single source for the release number shown in the footer; keep in step with CHANGELOG.md
+  release: '0.14.8',   // single source for the release number shown in the footer; keep in step with CHANGELOG.md
   modules: {
     tracker: {
       name: 'Request a Service',
@@ -15,11 +15,11 @@ window.CCS = {
     },
     scgss: {
       name: 'Student Grants',
-      system: 'CCS Student Conference Grant Support System',
+      system: 'CCS Student Grant Support',
       blurb: 'Apply, track approval and claim reimbursement.',
       status: 'Live',
       repo: 'https://github.com/zefanonuevo/ccs-scgss',
-      url: 'https://ccs.dlsu.edu.ph/scgss/'
+      url: 'https://ccs.dlsu.edu.ph/student-grants/'
     },
     vo: {
       name: 'Usage Dashboard',

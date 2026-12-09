@@ -6,6 +6,10 @@ See [Versions and restoring](README.md#versions-and-restoring).
 The release number comes from `release` in `assets/js/config.js` (it is no longer shown on the pages since 0.14.6; it still names the css and js files). Change it together with this file when you cut a new release.
 (`version: 'Draft v1'` is the draft stage of the whole site, not the release number.)
 
+## 0.14.8 - Student Grants moves to /student-grants/ (2026-12-09)
+- Every Student Grants link (Services menu and card, home quick action, search, footer) now opens **https://ccs.dlsu.edu.ph/student-grants/**, read from `modules.scgss.url` in `assets/js/config.js`. The old `/scgss/` address redirects there (Apache, set up in `ccs-scgss`).
+- The system is renamed **CCS Student Grant Support**; the home and Services wording now covers conferences, competitions, exhibits, public fora and other activities.
+
 ## Unreleased (2026-11-11, documentation)
 - `server/README.md`: GitHub settings updated after the owner's check (security policy and `main` ruleset on; private vulnerability reporting and code scanning still to enable). Merged branches are to be deleted after each pull request. Docs only.
 
